@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lists Workshop: Restaurant</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; background-color: #f4f4f9; }
+        .container { max-width: 600px; margin: auto; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        h1, h3 { color: #333; }
+        .panel { border: 1px solid #ccc; padding: 15px; margin-bottom: 15px; border-radius: 5px; }
+        button { padding: 8px 12px; cursor: pointer; background-color: #007bff; color: white; border: none; border-radius: 4px; }
+        button:hover { background-color: #0056b3; }
+        input { padding: 8px; margin-right: 5px; width: 150px; }
+        table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        th, td { border: 1px solid #ddd; padding: 10px; text-align: left; }
+        th { background-color: #f2f2f2; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Restaurant Flow</h1>
+        
+        <div class="panel">
+            <h3>Waiter: New Order</h3>
+            <input type="text" id="input-desc" placeholder="Dish name">
+            <input type="number" id="input-price" placeholder="Price ($)">
+            <button id="btn-request">Request Order</button>
+        </div>
+
+        <div class="panel">
+            <h3>Process Flow</h3>
+            <p>Enter the order ID to process:</p>
+            <input type="number" id="input-id" placeholder="Order ID">
+            <button id="btn-cook">Kitchen: Prepare</button>
+            <button id="btn-serve">Waiter: Serve</button>
+            <button id="btn-pay">Cashier: Pay</button>
+        </div>
+
+        <h3>Active Orders</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Description</th>
+                    <th>Total</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody id="orders-table">
+            </tbody>
+        </table>
+    </div>
+
+    <script src="app.js"></script> 
+</body>
+</html>
